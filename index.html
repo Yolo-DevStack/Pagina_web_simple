@@ -4,22 +4,78 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mi primera Pagina</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="javascript.js"></script>
 </head>
 <body>
-    <header style="background-color: beige;">
-        <h1>Mi primer sitio web :3</h1>
+    <header style="background-color: rgb(58, 183, 102);">
+        <h1 style="text-align: center;">MI PRIMER SITIO WEB</h1>
+        <nav >
+            <ul style="display: flex; justify-content:space-around; list-style: none;">
+                <li><a href="">HTML</a></li>
+                <li><a href="">CSS</a></li>
+                <li><a href="">javascript</a></li>
+            </ul>
+        </nav>
     </header>
 
     <main>
-        <h2>Aprendiendo Desarrollo web</h2>
+        <h3 style="text-align: center;">Aprendiendo Desarrollo web</h3>
+        <p>Creando esta pagina como practica.
+           Aprendiendo conceptos basicos sobre HMTL,CSS Y JAVASCRIPT
+           para el desarrollo web.
+        </p>
+        <h3>Guia para aprender lo basico en desarrollo web: </h3>
+        <ul>
+            <li><a href="#Seccion_HTML">HTML</a></li>
+            <li><a href="#seccion_css">CSS</a></li>
+            <li>JAVASCRIPT</li>
+        </ul>
     </main>
 
     <article>
-        <p> Estructura basica HTML: </p>
+        <h2 id="Seccion_HTML">HTML <em> (Hipertext Markup Lenguage) </em></h2>
+        <p>HTML 5 desarrollada a partir del año 2007 por el grupo The Web Standards 
+            Project (Proyecto de estándares Web), el nuevo estándar era muy ambicioso ya que 
+            pretendía crear un nuevo lenguaje HTML capaz de ejecutar aplicaciones completas, de 
+            hecho existían muchas entidades importantes que eran escépticas ante el desarrollo del 
+            lenguaje y su salida a la luz.  
+        </p>
+        <h3>Estructura basica de una pagina en HTML5</h3>
+        <img src="Sources/Estructura_HTML.jpg" alt="Estructura HTML">
+        <p>
+           Como se puede observar en primer lugar se encuentra la definición del tipo de 
+            documento, el cual se especifica con la etiqueta " !DOCTYPE" , seguidamente se encuentra 
+            la etiqueta "html" que especifica el principio y fin del documento HTML, entre las 
+            etiquetas de principio y fin del documento se ubican las etiquetas correspondientes al 
+            encabezado y cuerpo del documento cuyas etiquetas correspondientes 
+            son "head" y "body". A continuación se explica con detalle cada uno de estos 
+            apartados.  
+        </p>
+        <h3>Encabezado del documento <em>Etiqueta Head </em></h3>
+        <img src="Sources/head_doc.jpg" alt="Head">
+        <p>
+            Como se ha explicado anteriormente una de las partes principales en la estructura 
+            de un documento web, es la sección de cabecera del mismo, la cual se define mediante la 
+            etiqueta head. La explicación formal de esta etiqueta es que sirve de 
+            contenedor para el resto de etiquetas que puede contener esta sección. 
+        </p>
+        <h2 id="seccion_css"> CSS </h2>
     </article>
 
-    <footer>
-        Listo
+    <footer style="background-color: rgb(113, 232, 188);">
+        <a href="Sources/Curso-practico-HTML5.pdf" download="Curso-Practico-HTML"> Descarga el libro completo de -Curso practico de HTML5 - AQUI</a>
+        <p>
+           <strong> Nombre: Yolotzin</strong> <br>
+            Estudiando para Desarrolladora Full Stack -0//0-
+        </p>
+        <form action="" style="background-color: aquamarine; justify-content: center; border: 2px, solid, black; padding: 10px;">
+            <input type="text" placeholder="Sugerencias"> 
+            <br>
+            <input type="date" placeholder="Fecha"> 
+            <br>
+            <input type="submit" value="ENVIAR">
+        </form>
     </footer>
 </body>
 </html>
